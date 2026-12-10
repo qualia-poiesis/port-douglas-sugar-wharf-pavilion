@@ -1,0 +1,6 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://qualia.poiesis.org/entities/port-douglas-sugar-wharf-pavilion> a poiesis:EngineeredArtefact ;
+    dct:title "Port Douglas sugar-wharf pavilion" ;
+    poiesis:primaryArtefact <https://qualia.poiesis.org/entities/port-douglas-sugar-wharf-pavilion#artefact> .
